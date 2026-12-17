@@ -1,5 +1,22 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/oligopod/oligopod.r-universe.dev
 	branch = HEAD
+[submodule "antitrust"]
+	path = antitrust
+	url = https://github.com/luciu5/antitrust
+[submodule "antitrustBayes"]
+	path = antitrustBayes
+	url = https://github.com/luciu5/antitrustBayes
+[submodule "competitiontoolbox"]
+	path = competitiontoolbox
+	url = https://github.com/luciu5/competitiontoolbox
+[submodule "coordination"]
+	path = coordination
+	url = https://github.com/luciu5/coordination
+[submodule "trade"]
+	path = trade
+	url = https://github.com/luciu5/trade
+[submodule "vertical"]
+	path = vertical
+	url = https://github.com/luciu5/vertical
