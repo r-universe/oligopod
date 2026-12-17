@@ -1,0 +1,10 @@
+{
+  "id": 194257621,
+  "created_at": "2026-12-17T22:06:18.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["oligopod.r-universe.dev"]
+}
