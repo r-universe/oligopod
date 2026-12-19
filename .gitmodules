@@ -14,6 +14,9 @@
 [submodule "coordination"]
 	path = coordination
 	url = https://github.com/luciu5/coordination
+[submodule "financial"]
+	path = financial
+	url = https://github.com/luciu5/financial
 [submodule "trade"]
 	path = trade
 	url = https://github.com/luciu5/trade
