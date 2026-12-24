@@ -4,22 +4,22 @@
 	branch = HEAD
 [submodule "antitrust"]
 	path = antitrust
-	url = https://github.com/luciu5/antitrust
+	url = https://github.com/oligopod/antitrust
 [submodule "antitrustBayes"]
 	path = antitrustBayes
-	url = https://github.com/luciu5/antitrustBayes
+	url = https://github.com/oligopod/antitrustBayes
 [submodule "competitiontoolbox"]
 	path = competitiontoolbox
-	url = https://github.com/luciu5/competitiontoolbox
+	url = https://github.com/oligopod/competitiontoolbox
 [submodule "coordination"]
 	path = coordination
-	url = https://github.com/luciu5/coordination
+	url = https://github.com/oligopod/coordination
 [submodule "financial"]
 	path = financial
-	url = https://github.com/luciu5/financial
+	url = https://github.com/oligopod/financial
 [submodule "trade"]
 	path = trade
-	url = https://github.com/luciu5/trade
+	url = https://github.com/oligopod/trade
 [submodule "vertical"]
 	path = vertical
 	url = https://github.com/oligopod/vertical
